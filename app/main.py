@@ -7,7 +7,7 @@ Your task:
   2. Call Azure OpenAI to classify a Memphis 311 service request
   3. Call Azure Content Safety to check text for harmful content
   4. Call Azure AI Language to extract key phrases from a complaint
-  5. Write result.json with responses from all three services
+  5. Write result.json with responses from all three services.
 
 Output: result.json with required fields (task, status, outputs, metadata)
 """
